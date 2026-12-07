@@ -26,6 +26,10 @@ const pages = {
   about: {
     file: 'pages/about.html',
     chunks: ['/javascripts/index.js', '/javascripts/allStyles.js']
+  },
+  styleguide: {
+    file: 'pages/styleguide.html',
+    chunks: ['/javascripts/styleguide.js']
   }
 };
 
